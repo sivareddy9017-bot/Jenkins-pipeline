@@ -15,6 +15,11 @@ pipeline{
                 echo "Test"
             }
         }
+         stage('deploy'){
+            script{
+                echo "Test"
+            }
+        }
     
         }
 
